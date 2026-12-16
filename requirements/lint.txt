@@ -170,14 +170,6 @@ hupper==1.12
     #   pyramid
 hypothesis==6.101.0
     # via -r requirements/tests.txt
-importlib-metadata==7.0.1
-    # via
-    #   -r requirements/functests.txt
-    #   -r requirements/tests.txt
-    #   data-tasks
-    #   h-api
-    #   h-assets
-    #   pip-sync-faster
 importlib-resources==6.4.0
     # via
     #   -r requirements/functests.txt
@@ -346,7 +338,7 @@ pyproject-hooks==1.0.0
     #   -r requirements/tests.txt
     #   build
     #   pip-tools
-pyramid==2.0.2
+pyramid==2.1
     # via
     #   -r requirements/functests.txt
     #   -r requirements/tests.txt
@@ -573,11 +565,6 @@ wsaccel==0.6.6
     # via
     #   -r requirements/functests.txt
     #   -r requirements/tests.txt
-zipp==3.17.0
-    # via
-    #   -r requirements/functests.txt
-    #   -r requirements/tests.txt
-    #   importlib-metadata
 zope-deprecation==5.0
     # via
     #   -r requirements/functests.txt
