@@ -4309,14 +4309,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-hypothesis@npm:2.6":
-  version: 2.6.0
-  resolution: "eslint-config-hypothesis@npm:2.6.0"
+"eslint-config-hypothesis@npm:3.3":
+  version: 3.3.1
+  resolution: "eslint-config-hypothesis@npm:3.3.1"
   peerDependencies:
-    eslint-plugin-mocha: ">=5.2.1"
-    eslint-plugin-react: ">=7.12.4"
-    eslint-plugin-react-hooks: ">=3.0.0"
-  checksum: 3d326860ced81e68938f230d41ed48efc63c86ea720d467acf7d994f9887ba5554c39754dd30553a1da7fcdd70891f6a5db1163c07a09a5c9a5de99a57b3a79a
+    "@vitest/eslint-plugin": ">=1.1.43"
+    eslint-plugin-jsx-a11y: ">=6.10.0"
+    eslint-plugin-react: ">=7.34.0"
+    eslint-plugin-react-hooks: ">=5.0.0"
+    globals: ">=15.11.0"
+    typescript-eslint: ">=8.10.0"
+  peerDependenciesMeta:
+    eslint-plugin-jsx-a11y:
+      optional: true
+    eslint-plugin-react:
+      optional: true
+    eslint-plugin-react-hooks:
+      optional: true
+    typescript-eslint:
+      optional: true
+  checksum: b67c85bb9f36f941ed47400208b799a8821e908b762c6096e81b88da10827c11bd95b5fb0dc9385e4723ef97181f8eeb33591b1928a40f272ff7b33efcb4d0ee
   languageName: node
   linkType: hard
 
@@ -5373,7 +5385,7 @@ __metadata:
     diff: ^5.2.0
     escape-html: ^1.0.3
     eslint: ^8.57.0
-    eslint-config-hypothesis: 2.6
+    eslint-config-hypothesis: 3.3
     eslint-plugin-mocha: ^10.4.3
     eslint-plugin-react: ^7.34.1
     eslint-plugin-react-hooks: ^4.6.2
