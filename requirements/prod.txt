@@ -71,11 +71,6 @@ h-pyramid-sentry==1.2.4
     # via -r requirements/prod.in
 hupper==1.12
     # via pyramid
-importlib-metadata==7.0.1
-    # via
-    #   data-tasks
-    #   h-api
-    #   h-assets
 importlib-resources==6.4.0
     # via
     #   -r requirements/prod.in
@@ -112,7 +107,7 @@ markupsafe==2.1.5
     #   jinja2
     #   mako
     #   pyramid-jinja2
-newrelic==9.8.0
+newrelic==14.4.0
     # via -r requirements/prod.in
 oauthlib==3.2.2
     # via -r requirements/prod.in
@@ -268,8 +263,6 @@ ws4py==0.5.1
     # via -r requirements/prod.in
 wsaccel==0.6.6
     # via -r requirements/prod.in
-zipp==3.17.0
-    # via importlib-metadata
 zope-deprecation==5.0
     # via
     #   deform

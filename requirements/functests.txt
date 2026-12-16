@@ -100,13 +100,6 @@ hupper==1.12
     # via
     #   -r requirements/prod.txt
     #   pyramid
-importlib-metadata==7.0.1
-    # via
-    #   -r requirements/prod.txt
-    #   data-tasks
-    #   h-api
-    #   h-assets
-    #   pip-sync-faster
 importlib-resources==6.4.0
     # via
     #   -r requirements/prod.txt
@@ -150,7 +143,7 @@ markupsafe==2.1.5
     #   jinja2
     #   mako
     #   pyramid-jinja2
-newrelic==9.8.0
+newrelic==14.4.0
     # via -r requirements/prod.txt
 oauthlib==3.2.2
     # via -r requirements/prod.txt
@@ -368,10 +361,6 @@ ws4py==0.5.1
     # via -r requirements/prod.txt
 wsaccel==0.6.6
     # via -r requirements/prod.txt
-zipp==3.17.0
-    # via
-    #   -r requirements/prod.txt
-    #   importlib-metadata
 zope-deprecation==5.0
     # via
     #   -r requirements/prod.txt
