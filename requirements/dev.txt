@@ -104,13 +104,6 @@ hupper==1.12
     # via
     #   -r requirements/prod.txt
     #   pyramid
-importlib-metadata==7.0.1
-    # via
-    #   -r requirements/prod.txt
-    #   data-tasks
-    #   h-api
-    #   h-assets
-    #   pip-sync-faster
 importlib-resources==6.4.0
     # via
     #   -r requirements/prod.txt
@@ -232,7 +225,7 @@ pyproject-hooks==1.0.0
     # via
     #   build
     #   pip-tools
-pyramid==2.0.2
+pyramid==2.1
     # via
     #   -r requirements/prod.txt
     #   h-assets
@@ -385,10 +378,6 @@ ws4py==0.5.1
     # via -r requirements/prod.txt
 wsaccel==0.6.6
     # via -r requirements/prod.txt
-zipp==3.17.0
-    # via
-    #   -r requirements/prod.txt
-    #   importlib-metadata
 zope-deprecation==5.0
     # via
     #   -r requirements/prod.txt
