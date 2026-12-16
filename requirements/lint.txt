@@ -174,10 +174,6 @@ importlib-metadata==7.0.1
     # via
     #   -r requirements/functests.txt
     #   -r requirements/tests.txt
-    #   data-tasks
-    #   h-api
-    #   h-assets
-    #   pip-sync-faster
 importlib-resources==6.4.0
     # via
     #   -r requirements/functests.txt
@@ -533,7 +529,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-waitress==2.1.2
+waitress==3.0.2
     # via
     #   -r requirements/functests.txt
     #   webtest
@@ -553,7 +549,7 @@ webob==1.8.7
     #   -r requirements/tests.txt
     #   pyramid
     #   webtest
-webtest==3.0.0
+webtest==3.0.7
     # via -r requirements/functests.txt
 wheel==0.42.0
     # via

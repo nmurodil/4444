@@ -101,12 +101,7 @@ hupper==1.12
     #   -r requirements/prod.txt
     #   pyramid
 importlib-metadata==7.0.1
-    # via
-    #   -r requirements/prod.txt
-    #   data-tasks
-    #   h-api
-    #   h-assets
-    #   pip-sync-faster
+    # via -r requirements/prod.txt
 importlib-resources==6.4.0
     # via
     #   -r requirements/prod.txt
@@ -341,7 +336,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-waitress==2.1.2
+waitress==3.0.2
     # via webtest
 wcwidth==0.2.13
     # via
@@ -356,7 +351,7 @@ webob==1.8.7
     #   -r requirements/prod.txt
     #   pyramid
     #   webtest
-webtest==3.0.0
+webtest==3.0.7
     # via -r requirements/functests.in
 wheel==0.42.0
     # via pip-tools
