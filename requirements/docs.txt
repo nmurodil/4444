@@ -36,8 +36,6 @@ idna==3.7
     #   requests
 imagesize==1.4.1
     # via sphinx
-importlib-metadata==7.0.1
-    # via pip-sync-faster
 jinja2==3.1.4
     # via sphinx
 markupsafe==2.1.5
@@ -77,7 +75,7 @@ sphinx==7.3.7
     #   sphinxcontrib-serializinghtml
 sphinx-autobuild==2024.4.16
     # via -r requirements/docs.in
-sphinx-rtd-theme==2.0.0
+sphinx-rtd-theme==3.1.0
     # via -r requirements/docs.in
 sphinxcontrib-applehelp==1.0.7
     # via sphinx
@@ -105,8 +103,6 @@ websockets==12.0
     # via sphinx-autobuild
 wheel==0.42.0
     # via pip-tools
-zipp==3.17.0
-    # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:
 # pip
