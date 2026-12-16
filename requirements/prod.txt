@@ -65,17 +65,12 @@ h-api==1.1.0
     # via -r requirements/prod.in
 h-assets==1.0.6
     # via -r requirements/prod.in
-h-matchers==1.2.15
+h-matchers==1.2.17
     # via -r requirements/prod.in
 h-pyramid-sentry==1.2.4
     # via -r requirements/prod.in
 hupper==1.12
     # via pyramid
-importlib-metadata==7.0.1
-    # via
-    #   data-tasks
-    #   h-api
-    #   h-assets
 importlib-resources==6.4.0
     # via
     #   -r requirements/prod.in
@@ -268,8 +263,6 @@ ws4py==0.5.1
     # via -r requirements/prod.in
 wsaccel==0.6.6
     # via -r requirements/prod.in
-zipp==3.17.0
-    # via importlib-metadata
 zope-deprecation==5.0
     # via
     #   deform
