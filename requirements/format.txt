@@ -8,12 +8,10 @@ black==24.4.2
     # via -r requirements/format.in
 build==1.0.3
     # via pip-tools
-click==8.1.7
+click==8.5.1
     # via
     #   black
     #   pip-tools
-importlib-metadata==7.0.1
-    # via pip-sync-faster
 isort==5.13.2
     # via -r requirements/format.in
 mypy-extensions==1.0.0
@@ -38,8 +36,6 @@ pyproject-hooks==1.0.0
     #   pip-tools
 wheel==0.42.0
     # via pip-tools
-zipp==3.17.0
-    # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:
 # pip
