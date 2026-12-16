@@ -71,11 +71,6 @@ h-pyramid-sentry==1.2.4
     # via -r requirements/prod.in
 hupper==1.12
     # via pyramid
-importlib-metadata==7.0.1
-    # via
-    #   data-tasks
-    #   h-api
-    #   h-assets
 importlib-resources==6.4.0
     # via
     #   -r requirements/prod.in
@@ -121,7 +116,7 @@ packaging==24.0
     #   -r requirements/prod.in
     #   gunicorn
     #   zope-sqlalchemy
-passlib==1.7.4
+passlib==1.9.6
     # via -r requirements/prod.in
 pastedeploy==3.1.0
     # via plaster-pastedeploy
@@ -268,8 +263,6 @@ ws4py==0.5.1
     # via -r requirements/prod.in
 wsaccel==0.6.6
     # via -r requirements/prod.in
-zipp==3.17.0
-    # via importlib-metadata
 zope-deprecation==5.0
     # via
     #   deform
